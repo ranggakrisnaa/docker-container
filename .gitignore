@@ -1,0 +1,29 @@
+# Environment variables
+.env
+
+# Backup files
+backup-*
+*.sql
+*.dump
+
+# Docker volumes
+data/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/

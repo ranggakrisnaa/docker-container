@@ -1,0 +1,32 @@
+version: '3.8'
+
+# Development overrides
+# This file is automatically loaded by docker-compose
+# Use this for local development customizations
+
+services:
+  # Example: Add debug ports or enable verbose logging
+  postgres-primary:
+    environment:
+      - POSTGRES_LOG_STATEMENT=all
+    # Uncomment to enable query logging
+    # command: >
+    #   postgres
+    #   -c log_statement=all
+    #   -c log_duration=on
+
+  redis:
+    # Uncomment to enable Redis logging
+    # command: >
+    #   redis-server 
+    #   --loglevel debug
+
+  kafka:
+    environment:
+      # Enable more verbose Kafka logging if needed
+      - KAFKA_LOG4J_ROOT_LOGLEVEL=INFO
+
+  elasticsearch:
+    environment:
+      # Enable more verbose ES logging if needed
+      - "ES_JAVA_OPTS=-Xms512m -Xmx512m"
